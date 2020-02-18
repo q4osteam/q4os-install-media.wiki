@@ -36,6 +36,7 @@ The UEFI version of installer installs Q4OS to the UEFI boot menu which means by
  Samsung - Esc, F12<br>
  Sony - F11, F12<br>
  Toshiba - F12<br>
+
 You need to tap the function key straight away and before Windows boots. This will bring up a menu and you can choose to either boot into Windows or Q4OS. If you choose Q4OS from this menu then Q4OS will load and you can begin using and enjoying it.
 
 
