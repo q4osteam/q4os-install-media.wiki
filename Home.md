@@ -23,19 +23,19 @@ Note, the '(ESP)' device, EFI System Partition, will vary by hardware. As the ke
 ### 4. Pull up boot menu
 The UEFI version of installer installs Q4OS to the UEFI boot menu which means by default you won't see it when you boot your computer. Your computer will instead continue to boot into Windows and it will appear that nothing has in fact happened. To boot into Q4OS restart your computer and press the function key to pull up your boot menu. The following list provides the function keys for common computer manufacturers:
 
- Acer - Esc, F9, F12
- ASUS - Esc, F8
- Compaq - Esc, F9
- Dell - F12
- EMachines - F12
- HP - Esc, F9
- Intel - F10
- Lenovo - F8, F10, F12
- NEC - F5
- Packard Bell - F8
- Samsung - Esc, F12
- Sony - F11, F12
- Toshiba - F12
+ Acer - Esc, F9, F12<br>
+ ASUS - Esc, F8<br>
+ Compaq - Esc, F9<br>
+ Dell - F12<br>
+ EMachines - F12<br>
+ HP - Esc, F9<br>
+ Intel - F10<br>
+ Lenovo - F8, F10, F12<br>
+ NEC - F5<br>
+ Packard Bell - F8<br>
+ Samsung - Esc, F12<br>
+ Sony - F11, F12<br>
+ Toshiba - F12<br>
 You need to tap the function key straight away and before Windows boots. This will bring up a menu and you can choose to either boot into Windows or Q4OS. If you choose Q4OS from this menu then Q4OS will load and you can begin using and enjoying it.
 
 
