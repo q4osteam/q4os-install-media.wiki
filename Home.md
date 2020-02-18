@@ -14,7 +14,7 @@ On Windows 10, depending on the security policy of your system, a popup window t
 You will be asked to choose the storage space, this means how much storage you would like to assign for Q4OS in your Windows's drive. The installer will start downloading, extracting and expanding the target image file. Installation itself could take a time, from a minute up to an hour depending on the disk size selected, so please be patient. Once the installation process has finished, close the installer window and restart computer.
 
 ### 3. Secure boot setup
-Once booted for the first time, you might be asked to enroll a MOK, Machine Owner Key, used for signing UEFI boot loaders. Please read the MOK enrollment instructions. Just proceed the steps from the link above to enroll the 'adminu_wubi.cer' key, see the complete key file path:
+Once booted for the first time, you might be asked to enroll a MOK, Machine Owner Key, used for signing UEFI boot loaders. Please read the [MOK enrollment instructions](https://github.com/q4osteam/q4os-install-media/wiki/MOKManager). Just proceed the steps from the link above to enroll the 'adminu_wubi.cer' key, see the complete key file path:
 
 (ESP)/EFI/debian/wubildr/adminu_wubi.cer
 Note, the '(ESP)' device, EFI System Partition, will vary by hardware. As the key is enrolled, Secure boot will allow you to boot Q4OS in a smooth and safe way.
